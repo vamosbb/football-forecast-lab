@@ -2251,7 +2251,16 @@
       "p_goals_over_2_5": 0.62605319,
       "p_corners_over": 0.73661902,
       "p_cards_over": 0.41765448,
-      "result": null
+      "result": {
+        "home_goals": 1,
+        "away_goals": 2,
+        "outcome": "2",
+        "logloss": 2.006586,
+        "brier": 1.244756,
+        "goals_over_2_5_brier": 0.139836,
+        "corners_brier": 0.542608,
+        "cards_brier": 0.174435
+      }
     },
     {
       "league": "fr.1",
@@ -2268,7 +2277,16 @@
       "p_goals_over_2_5": 0.48526818,
       "p_corners_over": 0.5982829,
       "p_cards_over": 0.26462478,
-      "result": null
+      "result": {
+        "home_goals": 1,
+        "away_goals": 3,
+        "outcome": "2",
+        "logloss": 1.572267,
+        "brier": 0.989752,
+        "goals_over_2_5_brier": 0.264949,
+        "corners_brier": 0.357942,
+        "cards_brier": 0.070026
+      }
     },
     {
       "league": "it.1",
@@ -2285,7 +2303,16 @@
       "p_goals_over_2_5": 0.36191355,
       "p_corners_over": 0.92206591,
       "p_cards_over": 0.14216698,
-      "result": null
+      "result": {
+        "home_goals": 3,
+        "away_goals": 0,
+        "outcome": "1",
+        "logloss": 0.748066,
+        "brier": 0.416934,
+        "goals_over_2_5_brier": 0.407154,
+        "corners_brier": 0.006074,
+        "cards_brier": 0.020211
+      }
     },
     {
       "league": "es.1",
@@ -2302,7 +2329,16 @@
       "p_goals_over_2_5": 0.690893,
       "p_corners_over": 0.51972639,
       "p_cards_over": 0.53479658,
-      "result": null
+      "result": {
+        "home_goals": 2,
+        "away_goals": 4,
+        "outcome": "2",
+        "logloss": 1.545673,
+        "brier": 1.003751,
+        "goals_over_2_5_brier": 0.095547,
+        "corners_brier": 0.270116,
+        "cards_brier": 0.216414
+      }
     },
     {
       "league": "it.1",
@@ -4898,6 +4934,74 @@
       "p_goals_over_2_5": 0.76391283,
       "p_corners_over": 0.59783368,
       "p_cards_over": 0.54645229,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875032",
+      "kickoff": "2026-12-14T17:30:00Z",
+      "recorded_at": "2026-11-30T07:22:46.482030+00:00",
+      "home": "Atalanta BC",
+      "away": "Genoa CFC",
+      "p_1x2": [
+        0.56613537,
+        0.20765622,
+        0.22620841
+      ],
+      "p_goals_over_2_5": 0.64902083,
+      "p_corners_over": 0.5945236,
+      "p_cards_over": 0.21363306,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401874783",
+      "kickoff": "2026-12-14T19:45:00Z",
+      "recorded_at": "2026-11-30T07:22:46.482030+00:00",
+      "home": "Juventus FC",
+      "away": "AC Monza",
+      "p_1x2": [
+        0.76597065,
+        0.13758597,
+        0.09644339
+      ],
+      "p_goals_over_2_5": 0.72636834,
+      "p_corners_over": 0.75549683,
+      "p_cards_over": 0.20220793,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882772",
+      "kickoff": "2026-12-14T20:00:00Z",
+      "recorded_at": "2026-11-30T07:22:46.482030+00:00",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "RC Celta de Vigo",
+      "p_1x2": [
+        0.38289062,
+        0.32567585,
+        0.29143354
+      ],
+      "p_goals_over_2_5": 0.27963637,
+      "p_corners_over": 0.22527459,
+      "p_cards_over": 0.4869349,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879205",
+      "kickoff": "2026-12-14T20:00:00Z",
+      "recorded_at": "2026-11-30T07:22:46.482030+00:00",
+      "home": "Hull City AFC",
+      "away": "Tottenham Hotspur FC",
+      "p_1x2": [
+        0.36429749,
+        0.3407871,
+        0.2949154
+      ],
+      "p_goals_over_2_5": 0.35305313,
+      "p_corners_over": 0.79774019,
+      "p_cards_over": 0.51108886,
       "result": null
     }
   ]
