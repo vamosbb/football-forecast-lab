@@ -2433,7 +2433,16 @@
       "p_goals_over_2_5": 0.62349918,
       "p_corners_over": 0.31562655,
       "p_cards_over": 0.25025864,
-      "result": null
+      "result": {
+        "home_goals": 2,
+        "away_goals": 0,
+        "outcome": "1",
+        "logloss": 0.926068,
+        "brier": 0.549589,
+        "goals_over_2_5_brier": 0.388751,
+        "corners_brier": 0.468367,
+        "cards_brier": 0.062629
+      }
     },
     {
       "league": "es.1",
