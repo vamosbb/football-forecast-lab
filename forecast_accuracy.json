@@ -1,26 +1,26 @@
 {
   "note": "Only pre-kickoff saved production-engine predictions. Results require both teams in recent match histories; coverage may be incomplete.",
   "recorded": 238,
-  "completed": 112,
-  "pending": 126,
+  "completed": 122,
+  "pending": 116,
   "1x2_logloss": {
-    "n": 112,
-    "mean": 1.02709
+    "n": 122,
+    "mean": 1.00246
   },
   "1x2_brier": {
-    "n": 112,
-    "mean": 0.61296
+    "n": 122,
+    "mean": 0.59622
   },
   "goals_over_2_5_brier": {
-    "n": 112,
-    "mean": 0.25118
+    "n": 122,
+    "mean": 0.24519
   },
   "corners_over_8_5_brier": {
-    "n": 105,
-    "mean": 0.24238
+    "n": 115,
+    "mean": 0.23976
   },
   "cards_over_4_5_brier": {
-    "n": 105,
-    "mean": 0.19258
+    "n": 115,
+    "mean": 0.19749
   }
 }
