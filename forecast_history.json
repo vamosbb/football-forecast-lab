@@ -2719,7 +2719,16 @@
       "p_goals_over_2_5": 0.3335318,
       "p_corners_over": 0.89700551,
       "p_cards_over": 0.33604555,
-      "result": null
+      "result": {
+        "home_goals": 1,
+        "away_goals": 1,
+        "outcome": "X",
+        "logloss": 1.065393,
+        "brier": 0.652332,
+        "goals_over_2_5_brier": 0.111243,
+        "corners_brier": 0.804619,
+        "cards_brier": 0.112927
+      }
     },
     {
       "league": "de.1",
@@ -5128,6 +5137,57 @@
       "p_goals_over_2_5": 0.35305313,
       "p_corners_over": 0.79774019,
       "p_cards_over": 0.51108886,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875016",
+      "kickoff": "2026-12-18T17:30:00Z",
+      "recorded_at": "2026-12-04T07:40:15.416677+00:00",
+      "home": "Frosinone Calcio",
+      "away": "SS Lazio",
+      "p_1x2": [
+        0.2215061,
+        0.20648204,
+        0.57201187
+      ],
+      "p_goals_over_2_5": 0.64873786,
+      "p_corners_over": 0.83799907,
+      "p_cards_over": 0.22426432,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884700",
+      "kickoff": "2026-12-18T19:30:00Z",
+      "recorded_at": "2026-12-04T07:40:15.416677+00:00",
+      "home": "FC Bayern München",
+      "away": "SV Werder Bremen",
+      "p_1x2": [
+        0.91576885,
+        0.05719302,
+        0.02703813
+      ],
+      "p_goals_over_2_5": 0.87838268,
+      "p_corners_over": 0.84536264,
+      "p_cards_over": 0.18044169,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401874996",
+      "kickoff": "2026-12-18T19:45:00Z",
+      "recorded_at": "2026-12-04T07:40:15.416677+00:00",
+      "home": "US Lecce",
+      "away": "FC Internazionale Milano",
+      "p_1x2": [
+        0.04135364,
+        0.07460879,
+        0.88403757
+      ],
+      "p_goals_over_2_5": 0.84366147,
+      "p_corners_over": 0.56357425,
+      "p_cards_over": 0.25779458,
       "result": null
     }
   ]
