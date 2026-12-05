@@ -2849,7 +2849,16 @@
       "p_goals_over_2_5": 0.63762297,
       "p_corners_over": 0.74181391,
       "p_cards_over": 0.48112931,
-      "result": null
+      "result": {
+        "home_goals": 3,
+        "away_goals": 0,
+        "outcome": "1",
+        "logloss": 0.912122,
+        "brier": 0.539704,
+        "goals_over_2_5_brier": 0.131317,
+        "corners_brier": 0.06666,
+        "cards_brier": 0.269227
+      }
     },
     {
       "league": "es.1",
@@ -2866,7 +2875,16 @@
       "p_goals_over_2_5": 0.55240864,
       "p_corners_over": 0.87927803,
       "p_cards_over": 0.50280884,
-      "result": null
+      "result": {
+        "home_goals": 1,
+        "away_goals": 2,
+        "outcome": "2",
+        "logloss": 0.963083,
+        "brier": 0.58032,
+        "goals_over_2_5_brier": 0.200338,
+        "corners_brier": 0.014574,
+        "cards_brier": 0.252817
+      }
     },
     {
       "league": "it.1",
@@ -2883,7 +2901,16 @@
       "p_goals_over_2_5": 0.62795629,
       "p_corners_over": 0.61175957,
       "p_cards_over": 0.21319572,
-      "result": null
+      "result": {
+        "home_goals": 2,
+        "away_goals": 0,
+        "outcome": "1",
+        "logloss": 2.308603,
+        "brier": 1.387759,
+        "goals_over_2_5_brier": 0.394329,
+        "corners_brier": 0.37425,
+        "cards_brier": 0.045452
+      }
     },
     {
       "league": "de.1",
@@ -2900,7 +2927,16 @@
       "p_goals_over_2_5": 0.46013809,
       "p_corners_over": 0.48927454,
       "p_cards_over": 0.42180979,
-      "result": null
+      "result": {
+        "home_goals": 1,
+        "away_goals": 2,
+        "outcome": "2",
+        "logloss": 1.310554,
+        "brier": 0.81822,
+        "goals_over_2_5_brier": 0.291451,
+        "corners_brier": 0.23939,
+        "cards_brier": 0.177923
+      }
     },
     {
       "league": "de.1",
@@ -2917,7 +2953,16 @@
       "p_goals_over_2_5": 0.80382567,
       "p_corners_over": 0.84874002,
       "p_cards_over": 0.52555028,
-      "result": null
+      "result": {
+        "home_goals": 3,
+        "away_goals": 1,
+        "outcome": "1",
+        "logloss": 0.198225,
+        "brier": 0.049327,
+        "goals_over_2_5_brier": 0.038484,
+        "corners_brier": 0.02288,
+        "cards_brier": 0.276203
+      }
     },
     {
       "league": "de.1",
@@ -2934,7 +2979,16 @@
       "p_goals_over_2_5": 0.63820659,
       "p_corners_over": 0.72315332,
       "p_cards_over": 0.34851723,
-      "result": null
+      "result": {
+        "home_goals": 2,
+        "away_goals": 0,
+        "outcome": "1",
+        "logloss": 0.573405,
+        "brier": 0.285668,
+        "goals_over_2_5_brier": 0.407308,
+        "corners_brier": 0.076644,
+        "cards_brier": 0.121464
+      }
     },
     {
       "league": "de.1",
@@ -2951,7 +3005,16 @@
       "p_goals_over_2_5": 0.8182819,
       "p_corners_over": 0.72739062,
       "p_cards_over": 0.23143286,
-      "result": null
+      "result": {
+        "home_goals": 1,
+        "away_goals": 3,
+        "outcome": "2",
+        "logloss": 2.444728,
+        "brier": 1.477668,
+        "goals_over_2_5_brier": 0.033021,
+        "corners_brier": 0.074316,
+        "cards_brier": 0.053561
+      }
     },
     {
       "league": "de.1",
@@ -2968,7 +3031,16 @@
       "p_goals_over_2_5": 0.71213593,
       "p_corners_over": 0.58598247,
       "p_cards_over": 0.31470172,
-      "result": null
+      "result": {
+        "home_goals": 1,
+        "away_goals": 1,
+        "outcome": "X",
+        "logloss": 1.664928,
+        "brier": 1.085318,
+        "goals_over_2_5_brier": 0.507138,
+        "corners_brier": 0.343375,
+        "cards_brier": 0.099037
+      }
     },
     {
       "league": "en.1",
@@ -2985,7 +3057,16 @@
       "p_goals_over_2_5": 0.4937831,
       "p_corners_over": 0.58588171,
       "p_cards_over": 0.60139531,
-      "result": null
+      "result": {
+        "home_goals": 0,
+        "away_goals": 2,
+        "outcome": "2",
+        "logloss": 1.66414,
+        "brier": 1.01927,
+        "goals_over_2_5_brier": 0.243822,
+        "corners_brier": 0.171494,
+        "cards_brier": 0.361676
+      }
     },
     {
       "league": "en.1",
@@ -3002,7 +3083,16 @@
       "p_goals_over_2_5": 0.61733692,
       "p_corners_over": 0.4309113,
       "p_cards_over": 0.35065909,
-      "result": null
+      "result": {
+        "home_goals": 3,
+        "away_goals": 3,
+        "outcome": "X",
+        "logloss": 1.538377,
+        "brier": 1.063181,
+        "goals_over_2_5_brier": 0.146431,
+        "corners_brier": 0.323862,
+        "cards_brier": 0.421644
+      }
     },
     {
       "league": "en.1",
@@ -3019,7 +3109,16 @@
       "p_goals_over_2_5": 0.52259957,
       "p_corners_over": 0.35541407,
       "p_cards_over": 0.35065909,
-      "result": null
+      "result": {
+        "home_goals": 2,
+        "away_goals": 1,
+        "outcome": "1",
+        "logloss": 0.584578,
+        "brier": 0.297511,
+        "goals_over_2_5_brier": 0.227911,
+        "corners_brier": 0.126319,
+        "cards_brier": 0.421644
+      }
     },
     {
       "league": "en.1",
@@ -3036,7 +3135,16 @@
       "p_goals_over_2_5": 0.69392886,
       "p_corners_over": 0.54468086,
       "p_cards_over": 0.29260571,
-      "result": null
+      "result": {
+        "home_goals": 3,
+        "away_goals": 1,
+        "outcome": "1",
+        "logloss": 0.397634,
+        "brier": 0.163482,
+        "goals_over_2_5_brier": 0.09368,
+        "corners_brier": 0.207316,
+        "cards_brier": 0.085618
+      }
     },
     {
       "league": "es.1",
@@ -3053,7 +3161,16 @@
       "p_goals_over_2_5": 0.53391139,
       "p_corners_over": 0.59240417,
       "p_cards_over": 0.41073525,
-      "result": null
+      "result": {
+        "home_goals": 2,
+        "away_goals": 1,
+        "outcome": "1",
+        "logloss": 0.688457,
+        "brier": 0.371538,
+        "goals_over_2_5_brier": 0.217239,
+        "corners_brier": 0.166134,
+        "cards_brier": 0.168703
+      }
     },
     {
       "league": "fr.1",
@@ -3070,7 +3187,16 @@
       "p_goals_over_2_5": 0.53290232,
       "p_corners_over": 0.6320186,
       "p_cards_over": 0.30741964,
-      "result": null
+      "result": {
+        "home_goals": 1,
+        "away_goals": 1,
+        "outcome": "X",
+        "logloss": 1.755687,
+        "brier": 1.237532,
+        "goals_over_2_5_brier": 0.283985,
+        "corners_brier": 0.13541,
+        "cards_brier": 0.479668
+      }
     },
     {
       "league": "it.1",
@@ -3087,7 +3213,16 @@
       "p_goals_over_2_5": 0.74393214,
       "p_corners_over": 0.84138761,
       "p_cards_over": 0.21706775,
-      "result": null
+      "result": {
+        "home_goals": 4,
+        "away_goals": 4,
+        "outcome": "X",
+        "logloss": 1.771103,
+        "brier": 1.155815,
+        "goals_over_2_5_brier": 0.065571,
+        "corners_brier": 0.025158,
+        "cards_brier": 0.047118
+      }
     },
     {
       "league": "es.1",
@@ -3104,7 +3239,16 @@
       "p_goals_over_2_5": 0.70373974,
       "p_corners_over": 0.90906151,
       "p_cards_over": 0.42951689,
-      "result": null
+      "result": {
+        "home_goals": 3,
+        "away_goals": 1,
+        "outcome": "1",
+        "logloss": 0.524488,
+        "brier": 0.249982,
+        "goals_over_2_5_brier": 0.08777,
+        "corners_brier": 0.00827,
+        "cards_brier": 0.184485
+      }
     },
     {
       "league": "de.1",
@@ -3121,7 +3265,16 @@
       "p_goals_over_2_5": 0.6988963,
       "p_corners_over": 0.68680458,
       "p_cards_over": 0.31539188,
-      "result": null
+      "result": {
+        "home_goals": 2,
+        "away_goals": 1,
+        "outcome": "1",
+        "logloss": 0.630028,
+        "brier": 0.328675,
+        "goals_over_2_5_brier": 0.090663,
+        "corners_brier": 0.098091,
+        "cards_brier": 0.099472
+      }
     },
     {
       "league": "en.1",
@@ -3138,7 +3291,16 @@
       "p_goals_over_2_5": 0.4559383,
       "p_corners_over": 0.54490588,
       "p_cards_over": 0.50908417,
-      "result": null
+      "result": {
+        "home_goals": 0,
+        "away_goals": 0,
+        "outcome": "X",
+        "logloss": 1.283275,
+        "brier": 0.862015,
+        "goals_over_2_5_brier": 0.20788,
+        "corners_brier": 0.207111,
+        "cards_brier": 0.259167
+      }
     },
     {
       "league": "fr.1",
