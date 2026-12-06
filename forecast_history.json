@@ -3317,7 +3317,16 @@
       "p_goals_over_2_5": 0.52399846,
       "p_corners_over": 0.75844347,
       "p_cards_over": 0.30741964,
-      "result": null
+      "result": {
+        "home_goals": 2,
+        "away_goals": 1,
+        "outcome": "1",
+        "logloss": 0.367066,
+        "brier": 0.144574,
+        "goals_over_2_5_brier": 0.226577,
+        "corners_brier": 0.05835,
+        "cards_brier": 0.094507
+      }
     },
     {
       "league": "fr.1",
@@ -3334,7 +3343,16 @@
       "p_goals_over_2_5": 0.68164675,
       "p_corners_over": 0.68165654,
       "p_cards_over": 0.31829642,
-      "result": null
+      "result": {
+        "home_goals": 0,
+        "away_goals": 1,
+        "outcome": "2",
+        "logloss": 2.694003,
+        "brier": 1.535656,
+        "goals_over_2_5_brier": 0.464642,
+        "corners_brier": 0.101343,
+        "cards_brier": 0.101313
+      }
     },
     {
       "league": "fr.1",
@@ -3351,7 +3369,16 @@
       "p_goals_over_2_5": 0.6336583,
       "p_corners_over": 0.25221184,
       "p_cards_over": 0.43866917,
-      "result": null
+      "result": {
+        "home_goals": 0,
+        "away_goals": 0,
+        "outcome": "X",
+        "logloss": 1.747086,
+        "brier": 1.187753,
+        "goals_over_2_5_brier": 0.401523,
+        "corners_brier": 0.063611,
+        "cards_brier": 0.315092
+      }
     },
     {
       "league": "fr.1",
@@ -3368,7 +3395,16 @@
       "p_goals_over_2_5": 0.52082948,
       "p_corners_over": 0.22377655,
       "p_cards_over": 0.22335201,
-      "result": null
+      "result": {
+        "home_goals": 0,
+        "away_goals": 2,
+        "outcome": "2",
+        "logloss": 1.198522,
+        "brier": 0.750753,
+        "goals_over_2_5_brier": 0.271263,
+        "corners_brier": 0.602523,
+        "cards_brier": 0.049886
+      }
     },
     {
       "league": "it.1",
@@ -3385,7 +3421,16 @@
       "p_goals_over_2_5": 0.53077248,
       "p_corners_over": 0.60239353,
       "p_cards_over": 0.20443001,
-      "result": null
+      "result": {
+        "home_goals": 0,
+        "away_goals": 1,
+        "outcome": "2",
+        "logloss": 2.253871,
+        "brier": 1.342383,
+        "goals_over_2_5_brier": 0.281719,
+        "corners_brier": 0.158091,
+        "cards_brier": 0.041792
+      }
     },
     {
       "league": "es.1",
@@ -3402,7 +3447,16 @@
       "p_goals_over_2_5": 0.70880261,
       "p_corners_over": 0.59787532,
       "p_cards_over": 0.2937498,
-      "result": null
+      "result": {
+        "home_goals": 4,
+        "away_goals": 1,
+        "outcome": "1",
+        "logloss": 0.17322,
+        "brier": 0.039543,
+        "goals_over_2_5_brier": 0.084796,
+        "corners_brier": 0.357455,
+        "cards_brier": 0.498789
+      }
     },
     {
       "league": "en.1",
@@ -3419,7 +3473,16 @@
       "p_goals_over_2_5": 0.58298752,
       "p_corners_over": 0.67653241,
       "p_cards_over": 0.36530228,
-      "result": null
+      "result": {
+        "home_goals": 1,
+        "away_goals": 1,
+        "outcome": "X",
+        "logloss": 1.290997,
+        "brier": 0.794381,
+        "goals_over_2_5_brier": 0.339874,
+        "corners_brier": 0.104631,
+        "cards_brier": 0.133446
+      }
     },
     {
       "league": "it.1",
@@ -5675,6 +5738,295 @@
       "p_goals_over_2_5": 0.97312459,
       "p_corners_over": 0.86659947,
       "p_cards_over": 0.38657787,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401874836",
+      "kickoff": "2026-12-20T11:30:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "ACF Fiorentina",
+      "away": "Bologna FC 1909",
+      "p_1x2": [
+        0.2158456,
+        0.21708277,
+        0.56707163
+      ],
+      "p_goals_over_2_5": 0.59002631,
+      "p_corners_over": 0.69535008,
+      "p_cards_over": 0.36097495,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882759",
+      "kickoff": "2026-12-20T13:00:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Málaga CF",
+      "p_1x2": [
+        0.60339568,
+        0.23159012,
+        0.1650142
+      ],
+      "p_goals_over_2_5": 0.47645518,
+      "p_corners_over": 0.77093525,
+      "p_cards_over": 0.47752483,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878739",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Ipswich Town FC",
+      "p_1x2": [
+        0.79344616,
+        0.1495251,
+        0.05702875
+      ],
+      "p_goals_over_2_5": 0.65664162,
+      "p_corners_over": 0.57282774,
+      "p_cards_over": 0.4578782,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879198",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "Nottingham Forest FC",
+      "away": "Everton FC",
+      "p_1x2": [
+        0.39917799,
+        0.34074074,
+        0.26008128
+      ],
+      "p_goals_over_2_5": 0.34281495,
+      "p_corners_over": 0.63364072,
+      "p_cards_over": 0.40626991,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878738",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "Sunderland AFC",
+      "away": "Crystal Palace FC",
+      "p_1x2": [
+        0.42920379,
+        0.30671964,
+        0.26407657
+      ],
+      "p_goals_over_2_5": 0.45107189,
+      "p_corners_over": 0.4465773,
+      "p_cards_over": 0.42814157,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401874785",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "Torino FC",
+      "away": "Cagliari Calcio",
+      "p_1x2": [
+        0.4516351,
+        0.25383309,
+        0.2945318
+      ],
+      "p_goals_over_2_5": 0.49545216,
+      "p_corners_over": 0.46396996,
+      "p_cards_over": 0.15268102,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875118",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "Venezia FC",
+      "away": "AC Monza",
+      "p_1x2": [
+        0.28307051,
+        0.23826941,
+        0.47866008
+      ],
+      "p_goals_over_2_5": 0.5570275,
+      "p_corners_over": 0.40329145,
+      "p_cards_over": 0.29801961,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884697",
+      "kickoff": "2026-12-20T14:30:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "p_1x2": [
+        0.50221006,
+        0.23518079,
+        0.26260915
+      ],
+      "p_goals_over_2_5": 0.59844835,
+      "p_corners_over": 0.68795248,
+      "p_cards_over": 0.2836946,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882764",
+      "kickoff": "2026-12-20T15:15:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "RC Celta de Vigo",
+      "away": "Club Atlético de Madrid",
+      "p_1x2": [
+        0.24447264,
+        0.27207732,
+        0.48345003
+      ],
+      "p_goals_over_2_5": 0.41646715,
+      "p_corners_over": 0.34850442,
+      "p_cards_over": 0.43073915,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884694",
+      "kickoff": "2026-12-20T16:30:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "1. FC Union Berlin",
+      "away": "TSG 1899 Hoffenheim",
+      "p_1x2": [
+        0.27013112,
+        0.24206728,
+        0.4878016
+      ],
+      "p_goals_over_2_5": 0.57383903,
+      "p_corners_over": 0.62624377,
+      "p_cards_over": 0.37563629,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879204",
+      "kickoff": "2026-12-20T16:30:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "Arsenal FC",
+      "away": "Manchester United FC",
+      "p_1x2": [
+        0.77901213,
+        0.15911207,
+        0.0618758
+      ],
+      "p_goals_over_2_5": 0.63709779,
+      "p_corners_over": 0.76913085,
+      "p_cards_over": 0.38394961,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875045",
+      "kickoff": "2026-12-20T17:00:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "Genoa CFC",
+      "away": "Udinese Calcio",
+      "p_1x2": [
+        0.43925434,
+        0.25124039,
+        0.30950527
+      ],
+      "p_goals_over_2_5": 0.51331904,
+      "p_corners_over": 0.56491924,
+      "p_cards_over": 0.24392645,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882766",
+      "kickoff": "2026-12-20T17:30:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "Deportivo Alavés",
+      "away": "Elche CF",
+      "p_1x2": [
+        0.49808155,
+        0.24209166,
+        0.25982679
+      ],
+      "p_goals_over_2_5": 0.54475717,
+      "p_corners_over": 0.47882276,
+      "p_cards_over": 0.52959113,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882761",
+      "kickoff": "2026-12-20T17:30:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "Getafe CF",
+      "away": "Levante UD",
+      "p_1x2": [
+        0.35796284,
+        0.31406537,
+        0.32797179
+      ],
+      "p_goals_over_2_5": 0.31464564,
+      "p_corners_over": 0.44432565,
+      "p_cards_over": 0.575268,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884693",
+      "kickoff": "2026-12-20T18:30:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "FC Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "p_1x2": [
+        0.44327725,
+        0.27251043,
+        0.28421232
+      ],
+      "p_goals_over_2_5": 0.45807808,
+      "p_corners_over": 0.53919841,
+      "p_cards_over": 0.37749973,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401874777",
+      "kickoff": "2026-12-20T19:45:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "Atalanta BC",
+      "away": "SSC Napoli",
+      "p_1x2": [
+        0.31191008,
+        0.23342202,
+        0.4546679
+      ],
+      "p_goals_over_2_5": 0.59644619,
+      "p_corners_over": 0.78928287,
+      "p_cards_over": 0.11237067,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882763",
+      "kickoff": "2026-12-20T20:00:00Z",
+      "recorded_at": "2026-12-06T06:47:28.597875+00:00",
+      "home": "RC Deportivo La Coruña",
+      "away": "Real Madrid CF",
+      "p_1x2": [
+        0.0999657,
+        0.15727686,
+        0.74275744
+      ],
+      "p_goals_over_2_5": 0.65232537,
+      "p_corners_over": 0.75992622,
+      "p_cards_over": 0.45377142,
       "result": null
     }
   ]
