@@ -3837,7 +3837,16 @@
       "p_goals_over_2_5": 0.71718079,
       "p_corners_over": 0.55137187,
       "p_cards_over": 0.32556174,
-      "result": null
+      "result": {
+        "home_goals": 1,
+        "away_goals": 0,
+        "outcome": "1",
+        "logloss": 0.346582,
+        "brier": 0.129118,
+        "goals_over_2_5_brier": 0.514348,
+        "corners_brier": 0.201267,
+        "cards_brier": 0.454867
+      }
     },
     {
       "league": "it.1",
@@ -3854,7 +3863,16 @@
       "p_goals_over_2_5": 0.55800988,
       "p_corners_over": 0.20816497,
       "p_cards_over": 0.2562151,
-      "result": null
+      "result": {
+        "home_goals": 1,
+        "away_goals": 0,
+        "outcome": "1",
+        "logloss": 0.27603,
+        "brier": 0.090318,
+        "goals_over_2_5_brier": 0.311375,
+        "corners_brier": 0.627003,
+        "cards_brier": 0.065646
+      }
     },
     {
       "league": "es.1",
@@ -3871,7 +3889,16 @@
       "p_goals_over_2_5": 0.51420189,
       "p_corners_over": 0.67823982,
       "p_cards_over": 0.42338,
-      "result": null
+      "result": {
+        "home_goals": 5,
+        "away_goals": 6,
+        "outcome": "2",
+        "logloss": 1.614457,
+        "brier": 1.017651,
+        "goals_over_2_5_brier": 0.236,
+        "corners_brier": 0.10353,
+        "cards_brier": 0.179251
+      }
     },
     {
       "league": "it.1",
@@ -6144,6 +6171,40 @@
       "p_goals_over_2_5": 0.65232537,
       "p_corners_over": 0.75992622,
       "p_cards_over": 0.45377142,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882765",
+      "kickoff": "2026-12-21T20:00:00Z",
+      "recorded_at": "2026-12-07T07:19:56.144570+00:00",
+      "home": "Athletic Club",
+      "away": "Real Betis Balompié",
+      "p_1x2": [
+        0.39405356,
+        0.25034148,
+        0.35560496
+      ],
+      "p_goals_over_2_5": 0.55158367,
+      "p_corners_over": 0.80437913,
+      "p_cards_over": 0.49758574,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879202",
+      "kickoff": "2026-12-21T20:00:00Z",
+      "recorded_at": "2026-12-07T07:19:56.144570+00:00",
+      "home": "Chelsea FC",
+      "away": "Aston Villa FC",
+      "p_1x2": [
+        0.52886343,
+        0.22116315,
+        0.24997342
+      ],
+      "p_goals_over_2_5": 0.74905193,
+      "p_corners_over": 0.58820944,
+      "p_cards_over": 0.4435117,
       "result": null
     }
   ]
