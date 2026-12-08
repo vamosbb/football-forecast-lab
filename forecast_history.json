@@ -3915,7 +3915,16 @@
       "p_goals_over_2_5": 0.6180066,
       "p_corners_over": 0.51938916,
       "p_cards_over": 0.2277239,
-      "result": null
+      "result": {
+        "home_goals": 2,
+        "away_goals": 1,
+        "outcome": "1",
+        "logloss": 1.227954,
+        "brier": 0.782144,
+        "goals_over_2_5_brier": 0.145919,
+        "corners_brier": 0.230987,
+        "cards_brier": 0.59641
+      }
     },
     {
       "league": "it.1",
@@ -3932,7 +3941,16 @@
       "p_goals_over_2_5": 0.53018714,
       "p_corners_over": 0.73546216,
       "p_cards_over": 0.30062729,
-      "result": null
+      "result": {
+        "home_goals": 3,
+        "away_goals": 1,
+        "outcome": "1",
+        "logloss": 0.830427,
+        "brier": 0.479694,
+        "goals_over_2_5_brier": 0.220724,
+        "corners_brier": 0.06998,
+        "cards_brier": 0.090377
+      }
     },
     {
       "league": "es.1",
@@ -3949,7 +3967,16 @@
       "p_goals_over_2_5": 0.48174579,
       "p_corners_over": 0.38381337,
       "p_cards_over": 0.58116559,
-      "result": null
+      "result": {
+        "home_goals": 6,
+        "away_goals": 1,
+        "outcome": "1",
+        "logloss": 0.490864,
+        "brier": 0.228027,
+        "goals_over_2_5_brier": 0.268587,
+        "corners_brier": 0.379686,
+        "cards_brier": 0.175422
+      }
     },
     {
       "league": "uefa.champions",
