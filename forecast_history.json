@@ -4935,7 +4935,16 @@
       "p_goals_over_2_5": 0.34020661,
       "p_corners_over": 0.52665706,
       "p_cards_over": 0.22851782,
-      "result": null
+      "result": {
+        "home_goals": 1,
+        "away_goals": 3,
+        "outcome": "2",
+        "logloss": 1.218557,
+        "brier": 0.747887,
+        "goals_over_2_5_brier": 0.435327,
+        "corners_brier": 0.277368,
+        "cards_brier": 0.595185
+      }
     },
     {
       "league": "fr.1",
@@ -4952,7 +4961,16 @@
       "p_goals_over_2_5": 0.52932758,
       "p_corners_over": 0.54920557,
       "p_cards_over": 0.35722174,
-      "result": null
+      "result": {
+        "home_goals": 1,
+        "away_goals": 1,
+        "outcome": "X",
+        "logloss": 1.39585,
+        "brier": 0.864657,
+        "goals_over_2_5_brier": 0.280188,
+        "corners_brier": 0.203216,
+        "cards_brier": 0.127607
+      }
     },
     {
       "league": "it.1",
@@ -4969,7 +4987,16 @@
       "p_goals_over_2_5": 0.71240694,
       "p_corners_over": 0.90277514,
       "p_cards_over": 0.28728833,
-      "result": null
+      "result": {
+        "home_goals": 2,
+        "away_goals": 3,
+        "outcome": "2",
+        "logloss": 0.716055,
+        "brier": 0.396469,
+        "goals_over_2_5_brier": 0.08271,
+        "corners_brier": 0.009453,
+        "cards_brier": 0.507958
+      }
     },
     {
       "league": "es.1",
@@ -4986,7 +5013,16 @@
       "p_goals_over_2_5": 0.56796971,
       "p_corners_over": 0.3094987,
       "p_cards_over": 0.63774662,
-      "result": null
+      "result": {
+        "home_goals": 0,
+        "away_goals": 0,
+        "outcome": "X",
+        "logloss": 1.410381,
+        "brier": 0.866047,
+        "goals_over_2_5_brier": 0.32259,
+        "corners_brier": 0.095789,
+        "cards_brier": 0.406721
+      }
     },
     {
       "league": "es.1",
@@ -6397,6 +6433,125 @@
       "p_goals_over_2_5": 0.74905193,
       "p_corners_over": 0.58820944,
       "p_cards_over": 0.4435117,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878737",
+      "kickoff": "2026-12-26T12:30:00Z",
+      "recorded_at": "2026-12-12T05:37:12.818482+00:00",
+      "home": "Aston Villa FC",
+      "away": "Leeds United FC",
+      "p_1x2": [
+        0.39357911,
+        0.29990588,
+        0.30651501
+      ],
+      "p_goals_over_2_5": 0.49121378,
+      "p_corners_over": 0.44306276,
+      "p_cards_over": 0.40044114,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879197",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "recorded_at": "2026-12-12T05:37:12.818482+00:00",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "p_1x2": [
+        0.51263119,
+        0.31126077,
+        0.17610805
+      ],
+      "p_goals_over_2_5": 0.36652897,
+      "p_corners_over": 0.50817438,
+      "p_cards_over": 0.38581217,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878734",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "recorded_at": "2026-12-12T05:37:12.818482+00:00",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "p_1x2": [
+        0.21981406,
+        0.3327327,
+        0.44745325
+      ],
+      "p_goals_over_2_5": 0.34398768,
+      "p_corners_over": 0.69528731,
+      "p_cards_over": 0.49169237,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879196",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "recorded_at": "2026-12-12T05:37:12.818482+00:00",
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
+      "p_1x2": [
+        0.19113311,
+        0.24565664,
+        0.56321025
+      ],
+      "p_goals_over_2_5": 0.60296969,
+      "p_corners_over": 0.29786659,
+      "p_cards_over": 0.36550791,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878731",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "recorded_at": "2026-12-12T05:37:12.818482+00:00",
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
+      "p_1x2": [
+        0.39551594,
+        0.30952521,
+        0.29495885
+      ],
+      "p_goals_over_2_5": 0.45413053,
+      "p_corners_over": 0.78525651,
+      "p_cards_over": 0.42345167,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878733",
+      "kickoff": "2026-12-26T17:30:00Z",
+      "recorded_at": "2026-12-12T05:37:12.818482+00:00",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "p_1x2": [
+        0.33933676,
+        0.31003053,
+        0.35063271
+      ],
+      "p_goals_over_2_5": 0.45988688,
+      "p_corners_over": 0.73547617,
+      "p_cards_over": 0.55185495,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878732",
+      "kickoff": "2026-12-26T20:00:00Z",
+      "recorded_at": "2026-12-12T05:37:12.818482+00:00",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "p_1x2": [
+        0.22277895,
+        0.26315524,
+        0.51406581
+      ],
+      "p_goals_over_2_5": 0.57393545,
+      "p_corners_over": 0.67108975,
+      "p_cards_over": 0.40607787,
       "result": null
     }
   ]
