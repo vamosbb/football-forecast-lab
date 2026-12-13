@@ -5559,7 +5559,16 @@
       "p_goals_over_2_5": 0.78406323,
       "p_corners_over": 0.87880855,
       "p_cards_over": 0.48224453,
-      "result": null
+      "result": {
+        "home_goals": 1,
+        "away_goals": 1,
+        "outcome": "X",
+        "logloss": 2.000697,
+        "brier": 1.336579,
+        "goals_over_2_5_brier": 0.614755,
+        "corners_brier": 0.014687,
+        "cards_brier": 0.23256
+      }
     },
     {
       "league": "it.1",
@@ -6732,6 +6741,57 @@
       "p_goals_over_2_5": 0.57393545,
       "p_corners_over": 0.67108975,
       "p_cards_over": 0.40607787,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878736",
+      "kickoff": "2026-12-27T14:00:00Z",
+      "recorded_at": "2026-12-13T12:41:06.731699+00:00",
+      "home": "Coventry City FC",
+      "away": "Chelsea FC",
+      "p_1x2": [
+        0.30066713,
+        0.24059571,
+        0.45873716
+      ],
+      "p_goals_over_2_5": 0.70812668,
+      "p_corners_over": 0.60456484,
+      "p_cards_over": 0.29565745,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879195",
+      "kickoff": "2026-12-27T16:30:00Z",
+      "recorded_at": "2026-12-13T12:41:06.731699+00:00",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "p_1x2": [
+        0.46843978,
+        0.27333172,
+        0.2582285
+      ],
+      "p_goals_over_2_5": 0.56509787,
+      "p_corners_over": 0.65822194,
+      "p_cards_over": 0.43591239,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878735",
+      "kickoff": "2026-12-27T19:00:00Z",
+      "recorded_at": "2026-12-13T12:41:06.731699+00:00",
+      "home": "Crystal Palace FC",
+      "away": "Arsenal FC",
+      "p_1x2": [
+        0.09798468,
+        0.21305105,
+        0.68896427
+      ],
+      "p_goals_over_2_5": 0.54756448,
+      "p_corners_over": 0.70909891,
+      "p_cards_over": 0.3696207,
       "result": null
     }
   ]
