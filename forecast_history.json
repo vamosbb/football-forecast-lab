@@ -7051,6 +7051,125 @@
       "p_corners_over": 0.73743279,
       "p_cards_over": 0.28807291,
       "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878730",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "recorded_at": "2026-12-16T05:46:29.544012+00:00",
+      "home": "Coventry City FC",
+      "away": "Brentford FC",
+      "p_1x2": [
+        0.13970292,
+        0.21877467,
+        0.6415224
+      ],
+      "p_goals_over_2_5": 0.62200107,
+      "p_corners_over": 0.42432425,
+      "p_cards_over": 0.24129112,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879193",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "recorded_at": "2026-12-16T05:46:29.544012+00:00",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "p_1x2": [
+        0.28528163,
+        0.24803562,
+        0.46668275
+      ],
+      "p_goals_over_2_5": 0.67374365,
+      "p_corners_over": 0.66413611,
+      "p_cards_over": 0.44569821,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879191",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "recorded_at": "2026-12-16T05:46:29.544012+00:00",
+      "home": "Fulham FC",
+      "away": "Arsenal FC",
+      "p_1x2": [
+        0.14017731,
+        0.29874037,
+        0.56108233
+      ],
+      "p_goals_over_2_5": 0.3562812,
+      "p_corners_over": 0.67937322,
+      "p_cards_over": 0.3533421,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879188",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "recorded_at": "2026-12-16T05:46:29.544012+00:00",
+      "home": "Manchester United FC",
+      "away": "Sunderland AFC",
+      "p_1x2": [
+        0.51882121,
+        0.26961221,
+        0.21156658
+      ],
+      "p_goals_over_2_5": 0.53987302,
+      "p_corners_over": 0.57537734,
+      "p_cards_over": 0.42883698,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879187",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "recorded_at": "2026-12-16T05:46:29.544012+00:00",
+      "home": "Newcastle United FC",
+      "away": "Nottingham Forest FC",
+      "p_1x2": [
+        0.48603383,
+        0.2982856,
+        0.21568057
+      ],
+      "p_goals_over_2_5": 0.44563669,
+      "p_corners_over": 0.4990037,
+      "p_cards_over": 0.5321272,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879194",
+      "kickoff": "2026-12-30T20:15:00Z",
+      "recorded_at": "2026-12-16T05:46:29.544012+00:00",
+      "home": "Aston Villa FC",
+      "away": "Liverpool FC",
+      "p_1x2": [
+        0.41252417,
+        0.27561919,
+        0.31185664
+      ],
+      "p_goals_over_2_5": 0.58185158,
+      "p_corners_over": 0.63958077,
+      "p_cards_over": 0.47192502,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879189",
+      "kickoff": "2026-12-30T20:15:00Z",
+      "recorded_at": "2026-12-16T05:46:29.544012+00:00",
+      "home": "Ipswich Town FC",
+      "away": "Chelsea FC",
+      "p_1x2": [
+        0.25057344,
+        0.22659053,
+        0.52283603
+      ],
+      "p_goals_over_2_5": 0.73019078,
+      "p_corners_over": 0.49437487,
+      "p_cards_over": 0.44809706,
+      "result": null
     }
   ]
 }
