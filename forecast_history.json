@@ -7170,6 +7170,23 @@
       "p_corners_over": 0.49437487,
       "p_cards_over": 0.44809706,
       "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879182",
+      "kickoff": "2027-01-01T20:00:00Z",
+      "recorded_at": "2026-12-18T04:46:08.612294+00:00",
+      "home": "Leeds United FC",
+      "away": "Everton FC",
+      "p_1x2": [
+        0.53669386,
+        0.29545598,
+        0.16785016
+      ],
+      "p_goals_over_2_5": 0.40349446,
+      "p_corners_over": 0.60136423,
+      "p_cards_over": 0.33628875,
+      "result": null
     }
   ]
 }
