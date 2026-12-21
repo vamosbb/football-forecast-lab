@@ -7093,7 +7093,16 @@
       "p_goals_over_2_5": 0.59644619,
       "p_corners_over": 0.78928287,
       "p_cards_over": 0.11237067,
-      "result": null
+      "result": {
+        "home_goals": 2,
+        "away_goals": 2,
+        "outcome": "X",
+        "logloss": 1.454907,
+        "brier": 0.891653,
+        "goals_over_2_5_brier": 0.162856,
+        "corners_brier": 0.622967,
+        "cards_brier": 0.012627
+      }
     },
     {
       "league": "es.1",
@@ -7110,7 +7119,16 @@
       "p_goals_over_2_5": 0.65232537,
       "p_corners_over": 0.75992622,
       "p_cards_over": 0.45377142,
-      "result": null
+      "result": {
+        "home_goals": 0,
+        "away_goals": 3,
+        "outcome": "2",
+        "logloss": 0.297386,
+        "brier": 0.100903,
+        "goals_over_2_5_brier": 0.120878,
+        "corners_brier": 0.057635,
+        "cards_brier": 0.298366
+      }
     },
     {
       "league": "es.1",
@@ -8130,6 +8148,23 @@
       "p_goals_over_2_5": 0.40501136,
       "p_corners_over": 0.47618481,
       "p_cards_over": 0.41278514,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882756",
+      "kickoff": "2027-01-04T20:00:00Z",
+      "recorded_at": "2026-12-21T04:53:37.077344+00:00",
+      "home": "Real Betis Balompié",
+      "away": "Deportivo Alavés",
+      "p_1x2": [
+        0.59878739,
+        0.19781674,
+        0.20339587
+      ],
+      "p_goals_over_2_5": 0.68573394,
+      "p_corners_over": 0.69529008,
+      "p_cards_over": 0.47365886,
       "result": null
     }
   ]
