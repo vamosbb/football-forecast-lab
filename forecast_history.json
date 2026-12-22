@@ -7145,7 +7145,16 @@
       "p_goals_over_2_5": 0.55158367,
       "p_corners_over": 0.80437913,
       "p_cards_over": 0.49758574,
-      "result": null
+      "result": {
+        "home_goals": 2,
+        "away_goals": 1,
+        "outcome": "1",
+        "logloss": 0.931268,
+        "brier": 0.556297,
+        "goals_over_2_5_brier": 0.201077,
+        "corners_brier": 0.647026,
+        "cards_brier": 0.25242
+      }
     },
     {
       "league": "en.1",
@@ -7162,7 +7171,16 @@
       "p_goals_over_2_5": 0.74905193,
       "p_corners_over": 0.58820944,
       "p_cards_over": 0.4435117,
-      "result": null
+      "result": {
+        "home_goals": 0,
+        "away_goals": 2,
+        "outcome": "2",
+        "logloss": 1.386401,
+        "brier": 0.89115,
+        "goals_over_2_5_brier": 0.561079,
+        "corners_brier": 0.34599,
+        "cards_brier": 0.309679
+      }
     },
     {
       "league": "en.1",
@@ -8165,6 +8183,142 @@
       "p_goals_over_2_5": 0.68573394,
       "p_corners_over": 0.69529008,
       "p_cards_over": 0.47365886,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875126",
+      "kickoff": "2027-01-05T17:30:00Z",
+      "recorded_at": "2026-12-22T00:17:21.847655+00:00",
+      "home": "Genoa CFC",
+      "away": "AC Monza",
+      "p_1x2": [
+        0.38742142,
+        0.23721857,
+        0.37536
+      ],
+      "p_goals_over_2_5": 0.59433536,
+      "p_corners_over": 0.42780052,
+      "p_cards_over": 0.2287007,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875099",
+      "kickoff": "2027-01-05T17:30:00Z",
+      "recorded_at": "2026-12-22T00:17:21.847655+00:00",
+      "home": "Venezia FC",
+      "away": "AS Roma",
+      "p_1x2": [
+        0.05584323,
+        0.11434596,
+        0.82981081
+      ],
+      "p_goals_over_2_5": 0.67822268,
+      "p_corners_over": 0.58441829,
+      "p_cards_over": 0.41194323,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879177",
+      "kickoff": "2027-01-05T19:30:00Z",
+      "recorded_at": "2026-12-22T00:17:21.847655+00:00",
+      "home": "Arsenal FC",
+      "away": "Brentford FC",
+      "p_1x2": [
+        0.57291978,
+        0.26608639,
+        0.16099383
+      ],
+      "p_goals_over_2_5": 0.48888703,
+      "p_corners_over": 0.6829909,
+      "p_cards_over": 0.28334944,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879176",
+      "kickoff": "2027-01-05T19:30:00Z",
+      "recorded_at": "2026-12-22T00:17:21.847655+00:00",
+      "home": "Brighton & Hove Albion FC",
+      "away": "AFC Bournemouth",
+      "p_1x2": [
+        0.66320234,
+        0.22040095,
+        0.11639671
+      ],
+      "p_goals_over_2_5": 0.56681801,
+      "p_corners_over": 0.65104788,
+      "p_cards_over": 0.45633485,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879174",
+      "kickoff": "2027-01-05T19:30:00Z",
+      "recorded_at": "2026-12-22T00:17:21.847655+00:00",
+      "home": "Everton FC",
+      "away": "Aston Villa FC",
+      "p_1x2": [
+        0.2884666,
+        0.27845038,
+        0.43308302
+      ],
+      "p_goals_over_2_5": 0.56279285,
+      "p_corners_over": 0.48106685,
+      "p_cards_over": 0.45769881,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879169",
+      "kickoff": "2027-01-05T19:30:00Z",
+      "recorded_at": "2026-12-22T00:17:21.847655+00:00",
+      "home": "Nottingham Forest FC",
+      "away": "Hull City AFC",
+      "p_1x2": [
+        0.36300305,
+        0.33256965,
+        0.3044273
+      ],
+      "p_goals_over_2_5": 0.38012964,
+      "p_corners_over": 0.57895403,
+      "p_cards_over": 0.55887982,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875034",
+      "kickoff": "2027-01-05T19:45:00Z",
+      "recorded_at": "2026-12-22T00:17:21.847655+00:00",
+      "home": "AC Milan",
+      "away": "ACF Fiorentina",
+      "p_1x2": [
+        0.77747584,
+        0.13359607,
+        0.08892809
+      ],
+      "p_goals_over_2_5": 0.72049179,
+      "p_corners_over": 0.23460307,
+      "p_cards_over": 0.2762757,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878727",
+      "kickoff": "2027-01-05T20:15:00Z",
+      "recorded_at": "2026-12-22T00:17:21.847655+00:00",
+      "home": "Sunderland AFC",
+      "away": "Liverpool FC",
+      "p_1x2": [
+        0.22210041,
+        0.31131724,
+        0.46658235
+      ],
+      "p_goals_over_2_5": 0.40917521,
+      "p_corners_over": 0.54722491,
+      "p_cards_over": 0.47331075,
       "result": null
     }
   ]
