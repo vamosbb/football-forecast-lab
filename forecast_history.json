@@ -8320,6 +8320,159 @@
       "p_corners_over": 0.54722491,
       "p_cards_over": 0.47331075,
       "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875070",
+      "kickoff": "2027-01-06T11:30:00Z",
+      "recorded_at": "2026-12-23T05:31:24.912036+00:00",
+      "home": "Juventus FC",
+      "away": "Torino FC",
+      "p_1x2": [
+        0.69093979,
+        0.17348735,
+        0.13557286
+      ],
+      "p_goals_over_2_5": 0.65343881,
+      "p_corners_over": 0.80855092,
+      "p_cards_over": 0.13579275,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875087",
+      "kickoff": "2027-01-06T14:00:00Z",
+      "recorded_at": "2026-12-23T05:31:24.912036+00:00",
+      "home": "Frosinone Calcio",
+      "away": "Bologna FC 1909",
+      "p_1x2": [
+        0.32637299,
+        0.2073861,
+        0.46624091
+      ],
+      "p_goals_over_2_5": 0.73605589,
+      "p_corners_over": 0.84947638,
+      "p_cards_over": 0.41541197,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875033",
+      "kickoff": "2027-01-06T14:00:00Z",
+      "recorded_at": "2026-12-23T05:31:24.912036+00:00",
+      "home": "US Lecce",
+      "away": "Parma Calcio 1913",
+      "p_1x2": [
+        0.36938109,
+        0.29454217,
+        0.33607675
+      ],
+      "p_goals_over_2_5": 0.35708165,
+      "p_corners_over": 0.60571057,
+      "p_cards_over": 0.38480111,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401874843",
+      "kickoff": "2027-01-06T17:00:00Z",
+      "recorded_at": "2026-12-23T05:31:24.912036+00:00",
+      "home": "Atalanta BC",
+      "away": "Como 1907",
+      "p_1x2": [
+        0.23337356,
+        0.21486328,
+        0.55176316
+      ],
+      "p_goals_over_2_5": 0.62236101,
+      "p_corners_over": 0.76969768,
+      "p_cards_over": 0.11342513,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879175",
+      "kickoff": "2027-01-06T19:30:00Z",
+      "recorded_at": "2026-12-23T05:31:24.912036+00:00",
+      "home": "Crystal Palace FC",
+      "away": "Chelsea FC",
+      "p_1x2": [
+        0.26648638,
+        0.22064589,
+        0.51286773
+      ],
+      "p_goals_over_2_5": 0.7619037,
+      "p_corners_over": 0.80059078,
+      "p_cards_over": 0.46518275,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879173",
+      "kickoff": "2027-01-06T19:30:00Z",
+      "recorded_at": "2026-12-23T05:31:24.912036+00:00",
+      "home": "Fulham FC",
+      "away": "Tottenham Hotspur FC",
+      "p_1x2": [
+        0.33014677,
+        0.34989409,
+        0.31995914
+      ],
+      "p_goals_over_2_5": 0.32886544,
+      "p_corners_over": 0.78191417,
+      "p_cards_over": 0.41572399,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879172",
+      "kickoff": "2027-01-06T19:30:00Z",
+      "recorded_at": "2026-12-23T05:31:24.912036+00:00",
+      "home": "Ipswich Town FC",
+      "away": "Coventry City FC",
+      "p_1x2": [
+        0.47429643,
+        0.26115458,
+        0.26454898
+      ],
+      "p_goals_over_2_5": 0.61367349,
+      "p_corners_over": 0.2406889,
+      "p_cards_over": 0.27051536,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401874778",
+      "kickoff": "2027-01-06T19:45:00Z",
+      "recorded_at": "2026-12-23T05:31:24.912036+00:00",
+      "home": "SS Lazio",
+      "away": "FC Internazionale Milano",
+      "p_1x2": [
+        0.40539819,
+        0.19471677,
+        0.39988504
+      ],
+      "p_goals_over_2_5": 0.81834216,
+      "p_corners_over": 0.59438158,
+      "p_cards_over": 0.17909795,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879171",
+      "kickoff": "2027-01-06T20:15:00Z",
+      "recorded_at": "2026-12-23T05:31:24.912036+00:00",
+      "home": "Leeds United FC",
+      "away": "Manchester City FC",
+      "p_1x2": [
+        0.3677548,
+        0.30151123,
+        0.33073397
+      ],
+      "p_goals_over_2_5": 0.48998605,
+      "p_corners_over": 0.60681825,
+      "p_cards_over": 0.25648222,
+      "result": null
     }
   ]
 }
