@@ -8473,6 +8473,57 @@
       "p_corners_over": 0.60681825,
       "p_cards_over": 0.25648222,
       "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401874999",
+      "kickoff": "2027-01-07T17:30:00Z",
+      "recorded_at": "2026-12-24T05:34:50.974777+00:00",
+      "home": "US Sassuolo Calcio",
+      "away": "Udinese Calcio",
+      "p_1x2": [
+        0.44487864,
+        0.21913446,
+        0.3359869
+      ],
+      "p_goals_over_2_5": 0.67885269,
+      "p_corners_over": 0.51921506,
+      "p_cards_over": 0.23841911,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401874787",
+      "kickoff": "2027-01-07T19:45:00Z",
+      "recorded_at": "2026-12-24T05:34:50.974777+00:00",
+      "home": "SSC Napoli",
+      "away": "Cagliari Calcio",
+      "p_1x2": [
+        0.65504088,
+        0.21681718,
+        0.12814194
+      ],
+      "p_goals_over_2_5": 0.44795208,
+      "p_corners_over": 0.74329205,
+      "p_cards_over": 0.15430383,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879170",
+      "kickoff": "2027-01-07T20:00:00Z",
+      "recorded_at": "2026-12-24T05:34:50.974777+00:00",
+      "home": "Manchester United FC",
+      "away": "Newcastle United FC",
+      "p_1x2": [
+        0.28963597,
+        0.2390461,
+        0.47131793
+      ],
+      "p_goals_over_2_5": 0.7088329,
+      "p_corners_over": 0.72603496,
+      "p_cards_over": 0.56450566,
+      "result": null
     }
   ]
 }
