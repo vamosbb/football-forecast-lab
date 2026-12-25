@@ -8524,6 +8524,40 @@
       "p_corners_over": 0.72603496,
       "p_cards_over": 0.56450566,
       "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884691",
+      "kickoff": "2027-01-08T19:30:00Z",
+      "recorded_at": "2026-12-25T05:21:02.605393+00:00",
+      "home": "Borussia Dortmund",
+      "away": "1. FSV Mainz 05",
+      "p_1x2": [
+        0.74889173,
+        0.15755057,
+        0.0935577
+      ],
+      "p_goals_over_2_5": 0.64869708,
+      "p_corners_over": 0.78118345,
+      "p_cards_over": 0.39058131,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882742",
+      "kickoff": "2027-01-08T20:00:00Z",
+      "recorded_at": "2026-12-25T05:21:02.605393+00:00",
+      "home": "Elche CF",
+      "away": "Getafe CF",
+      "p_1x2": [
+        0.50814229,
+        0.30787172,
+        0.18398598
+      ],
+      "p_goals_over_2_5": 0.27374129,
+      "p_corners_over": 0.56202759,
+      "p_cards_over": 0.67031955,
+      "result": null
     }
   ]
 }
