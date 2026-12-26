@@ -8558,6 +8558,210 @@
       "p_corners_over": 0.56202759,
       "p_cards_over": 0.67031955,
       "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882744",
+      "kickoff": "2027-01-09T13:00:00Z",
+      "recorded_at": "2026-12-26T05:18:33.419907+00:00",
+      "home": "Club Atlético de Madrid",
+      "away": "Real Racing Club de Santander",
+      "p_1x2": [
+        0.8353303,
+        0.09882422,
+        0.06584548
+      ],
+      "p_goals_over_2_5": 0.83922991,
+      "p_corners_over": 0.72555088,
+      "p_cards_over": 0.48537197,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401874794",
+      "kickoff": "2027-01-09T14:00:00Z",
+      "recorded_at": "2026-12-26T05:18:33.419907+00:00",
+      "home": "AC Monza",
+      "away": "Frosinone Calcio",
+      "p_1x2": [
+        0.39592005,
+        0.19155996,
+        0.41251999
+      ],
+      "p_goals_over_2_5": 0.83392069,
+      "p_corners_over": 0.79578155,
+      "p_cards_over": 0.32768203,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884688",
+      "kickoff": "2027-01-09T14:30:00Z",
+      "recorded_at": "2026-12-26T05:18:33.419907+00:00",
+      "home": "Eintracht Frankfurt",
+      "away": "FC Schalke 04",
+      "p_1x2": [
+        0.63403857,
+        0.20380188,
+        0.16215955
+      ],
+      "p_goals_over_2_5": 0.60758219,
+      "p_corners_over": 0.67849838,
+      "p_cards_over": 0.3443396,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884685",
+      "kickoff": "2027-01-09T14:30:00Z",
+      "recorded_at": "2026-12-26T05:18:33.419907+00:00",
+      "home": "1. FC Köln",
+      "away": "SC Freiburg",
+      "p_1x2": [
+        0.36097201,
+        0.25114541,
+        0.38788257
+      ],
+      "p_goals_over_2_5": 0.56966619,
+      "p_corners_over": 0.52015239,
+      "p_cards_over": 0.36462629,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884683",
+      "kickoff": "2027-01-09T14:30:00Z",
+      "recorded_at": "2026-12-26T05:18:33.419907+00:00",
+      "home": "SC Paderborn 07",
+      "away": "RB Leipzig",
+      "p_1x2": [
+        0.27995125,
+        0.20916317,
+        0.51088558
+      ],
+      "p_goals_over_2_5": 0.73220157,
+      "p_corners_over": 0.73126586,
+      "p_cards_over": 0.12027374,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884689",
+      "kickoff": "2027-01-09T14:30:00Z",
+      "recorded_at": "2026-12-26T05:18:33.419907+00:00",
+      "home": "TSG 1899 Hoffenheim",
+      "away": "SV 07 Elversberg",
+      "p_1x2": [
+        0.64803901,
+        0.17535117,
+        0.17660981
+      ],
+      "p_goals_over_2_5": 0.76740447,
+      "p_corners_over": 0.86499603,
+      "p_cards_over": 0.26061404,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884690",
+      "kickoff": "2027-01-09T14:30:00Z",
+      "recorded_at": "2026-12-26T05:18:33.419907+00:00",
+      "home": "VfB Stuttgart",
+      "away": "FC Augsburg",
+      "p_1x2": [
+        0.57445142,
+        0.18539464,
+        0.24015394
+      ],
+      "p_goals_over_2_5": 0.80619964,
+      "p_corners_over": 0.81194942,
+      "p_cards_over": 0.23610847,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882743",
+      "kickoff": "2027-01-09T15:15:00Z",
+      "recorded_at": "2026-12-26T05:18:33.419907+00:00",
+      "home": "RC Deportivo La Coruña",
+      "away": "Rayo Vallecano de Madrid",
+      "p_1x2": [
+        0.43254975,
+        0.26495505,
+        0.3024952
+      ],
+      "p_goals_over_2_5": 0.47484856,
+      "p_corners_over": 0.82590545,
+      "p_cards_over": 0.492124,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875089",
+      "kickoff": "2027-01-09T17:00:00Z",
+      "recorded_at": "2026-12-26T05:18:33.419907+00:00",
+      "home": "AS Roma",
+      "away": "AC Milan",
+      "p_1x2": [
+        0.48553611,
+        0.23517102,
+        0.27929287
+      ],
+      "p_goals_over_2_5": 0.56870932,
+      "p_corners_over": 0.52220047,
+      "p_cards_over": 0.2994103,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884687",
+      "kickoff": "2027-01-09T17:30:00Z",
+      "recorded_at": "2026-12-26T05:18:33.419907+00:00",
+      "home": "Borussia Mönchengladbach",
+      "away": "FC Bayern München",
+      "p_1x2": [
+        0.06635628,
+        0.11376694,
+        0.81987678
+      ],
+      "p_goals_over_2_5": 0.76982229,
+      "p_corners_over": 0.88790631,
+      "p_cards_over": 0.30962512,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401874997",
+      "kickoff": "2027-01-09T19:45:00Z",
+      "recorded_at": "2026-12-26T05:18:33.419907+00:00",
+      "home": "Bologna FC 1909",
+      "away": "Genoa CFC",
+      "p_1x2": [
+        0.59052906,
+        0.22829117,
+        0.18117977
+      ],
+      "p_goals_over_2_5": 0.49330608,
+      "p_corners_over": 0.55557362,
+      "p_cards_over": 0.3131599,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882739",
+      "kickoff": "2027-01-09T20:00:00Z",
+      "recorded_at": "2026-12-26T05:18:33.419907+00:00",
+      "home": "Real Madrid CF",
+      "away": "Levante UD",
+      "p_1x2": [
+        0.90362232,
+        0.06784619,
+        0.0285315
+      ],
+      "p_goals_over_2_5": 0.80446766,
+      "p_corners_over": 0.60264776,
+      "p_cards_over": 0.41517619,
+      "result": null
     }
   ]
 }
