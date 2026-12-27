@@ -7353,7 +7353,16 @@
       "p_goals_over_2_5": 0.57393545,
       "p_corners_over": 0.67108975,
       "p_cards_over": 0.40607787,
-      "result": null
+      "result": {
+        "home_goals": 1,
+        "away_goals": 2,
+        "outcome": "2",
+        "logloss": 0.665404,
+        "brier": 0.355013,
+        "goals_over_2_5_brier": 0.181531,
+        "corners_brier": 0.108182,
+        "cards_brier": 0.164899
+      }
     },
     {
       "league": "en.1",
@@ -8815,6 +8824,210 @@
       "p_goals_over_2_5": 0.80446766,
       "p_corners_over": 0.60264776,
       "p_cards_over": 0.41517619,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401874805",
+      "kickoff": "2027-01-10T11:30:00Z",
+      "recorded_at": "2026-12-27T05:04:32.644878+00:00",
+      "home": "Como 1907",
+      "away": "SS Lazio",
+      "p_1x2": [
+        0.42870083,
+        0.25871228,
+        0.31258689
+      ],
+      "p_goals_over_2_5": 0.48283044,
+      "p_corners_over": 0.75986904,
+      "p_cards_over": 0.13898465,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882746",
+      "kickoff": "2027-01-10T13:00:00Z",
+      "recorded_at": "2026-12-27T05:04:32.644878+00:00",
+      "home": "Deportivo Alavés",
+      "away": "Real Sociedad de Fútbol",
+      "p_1x2": [
+        0.59845231,
+        0.18795984,
+        0.21358785
+      ],
+      "p_goals_over_2_5": 0.74878945,
+      "p_corners_over": 0.68167537,
+      "p_cards_over": 0.49824482,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875046",
+      "kickoff": "2027-01-10T14:00:00Z",
+      "recorded_at": "2026-12-27T05:04:32.644878+00:00",
+      "home": "ACF Fiorentina",
+      "away": "US Lecce",
+      "p_1x2": [
+        0.5270671,
+        0.22541158,
+        0.24752131
+      ],
+      "p_goals_over_2_5": 0.58729844,
+      "p_corners_over": 0.60215105,
+      "p_cards_over": 0.34157295,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875079",
+      "kickoff": "2027-01-10T14:00:00Z",
+      "recorded_at": "2026-12-27T05:04:32.644878+00:00",
+      "home": "Parma Calcio 1913",
+      "away": "Venezia FC",
+      "p_1x2": [
+        0.36213583,
+        0.31390305,
+        0.32396112
+      ],
+      "p_goals_over_2_5": 0.29989494,
+      "p_corners_over": 0.58640635,
+      "p_cards_over": 0.43132159,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884684",
+      "kickoff": "2027-01-10T14:30:00Z",
+      "recorded_at": "2026-12-27T05:04:32.644878+00:00",
+      "home": "SV Werder Bremen",
+      "away": "1. FC Union Berlin",
+      "p_1x2": [
+        0.69050128,
+        0.18079711,
+        0.12870161
+      ],
+      "p_goals_over_2_5": 0.64011947,
+      "p_corners_over": 0.36556474,
+      "p_cards_over": 0.42741714,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882741",
+      "kickoff": "2027-01-10T15:15:00Z",
+      "recorded_at": "2026-12-27T05:04:32.644878+00:00",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "Real Betis Balompié",
+      "p_1x2": [
+        0.3662506,
+        0.27443256,
+        0.35931684
+      ],
+      "p_goals_over_2_5": 0.44890122,
+      "p_corners_over": 0.65783295,
+      "p_cards_over": 0.51801203,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882737",
+      "kickoff": "2027-01-10T15:15:00Z",
+      "recorded_at": "2026-12-27T05:04:32.644878+00:00",
+      "home": "Valencia CF",
+      "away": "Málaga CF",
+      "p_1x2": [
+        0.59436095,
+        0.22889745,
+        0.17674161
+      ],
+      "p_goals_over_2_5": 0.50490925,
+      "p_corners_over": 0.56798932,
+      "p_cards_over": 0.5100157,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884686",
+      "kickoff": "2027-01-10T16:30:00Z",
+      "recorded_at": "2026-12-27T05:04:32.644878+00:00",
+      "home": "Hamburger SV",
+      "away": "Bayer 04 Leverkusen",
+      "p_1x2": [
+        0.16777696,
+        0.19934659,
+        0.63287645
+      ],
+      "p_goals_over_2_5": 0.63832345,
+      "p_corners_over": 0.65382502,
+      "p_cards_over": 0.40443108,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875015",
+      "kickoff": "2027-01-10T17:00:00Z",
+      "recorded_at": "2026-12-27T05:04:32.644878+00:00",
+      "home": "Torino FC",
+      "away": "Atalanta BC",
+      "p_1x2": [
+        0.279405,
+        0.2065273,
+        0.5140677
+      ],
+      "p_goals_over_2_5": 0.71041521,
+      "p_corners_over": 0.39283399,
+      "p_cards_over": 0.176141,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882745",
+      "kickoff": "2027-01-10T17:30:00Z",
+      "recorded_at": "2026-12-27T05:04:32.644878+00:00",
+      "home": "Athletic Club",
+      "away": "Villarreal CF",
+      "p_1x2": [
+        0.39806892,
+        0.24857913,
+        0.35335196
+      ],
+      "p_goals_over_2_5": 0.55938867,
+      "p_corners_over": 0.83778725,
+      "p_cards_over": 0.56824524,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875035",
+      "kickoff": "2027-01-10T19:45:00Z",
+      "recorded_at": "2026-12-27T05:04:32.644878+00:00",
+      "home": "FC Internazionale Milano",
+      "away": "Juventus FC",
+      "p_1x2": [
+        0.56063524,
+        0.1904058,
+        0.24895896
+      ],
+      "p_goals_over_2_5": 0.76415491,
+      "p_corners_over": 0.80959685,
+      "p_cards_over": 0.1129388,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882740",
+      "kickoff": "2027-01-10T20:00:00Z",
+      "recorded_at": "2026-12-27T05:04:32.644878+00:00",
+      "home": "CA Osasuna",
+      "away": "FC Barcelona",
+      "p_1x2": [
+        0.04850304,
+        0.08682295,
+        0.86467401
+      ],
+      "p_goals_over_2_5": 0.82170983,
+      "p_corners_over": 0.44902028,
+      "p_cards_over": 0.44673691,
       "result": null
     }
   ]
