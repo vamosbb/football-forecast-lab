@@ -1,8 +1,8 @@
 {
   "note": "Only pre-kickoff saved production-engine predictions. Results require both teams in recent match histories; coverage may be incomplete.",
-  "recorded": 382,
+  "recorded": 385,
   "completed": 287,
-  "pending": 95,
+  "pending": 98,
   "1x2_logloss": {
     "n": 287,
     "mean": 1.03181
