@@ -9107,6 +9107,74 @@
       "p_corners_over": 0.19048966,
       "p_cards_over": 0.5360318,
       "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884681",
+      "kickoff": "2027-01-12T17:30:00Z",
+      "recorded_at": "2026-12-29T01:40:00.313308+00:00",
+      "home": "RB Leipzig",
+      "away": "VfB Stuttgart",
+      "p_1x2": [
+        0.70290939,
+        0.15252441,
+        0.1445662
+      ],
+      "p_goals_over_2_5": 0.81400447,
+      "p_corners_over": 0.81173247,
+      "p_cards_over": 0.15885022,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884679",
+      "kickoff": "2027-01-12T19:30:00Z",
+      "recorded_at": "2026-12-29T01:40:00.313308+00:00",
+      "home": "FC Augsburg",
+      "away": "Borussia Mönchengladbach",
+      "p_1x2": [
+        0.74081106,
+        0.14097021,
+        0.11821873
+      ],
+      "p_goals_over_2_5": 0.80773131,
+      "p_corners_over": 0.68585685,
+      "p_cards_over": 0.43021542,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884676",
+      "kickoff": "2027-01-12T19:30:00Z",
+      "recorded_at": "2026-12-29T01:40:00.313308+00:00",
+      "home": "1. FC Köln",
+      "away": "Borussia Dortmund",
+      "p_1x2": [
+        0.26471587,
+        0.27490793,
+        0.4603762
+      ],
+      "p_goals_over_2_5": 0.43885363,
+      "p_corners_over": 0.65822628,
+      "p_cards_over": 0.38287562,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884678",
+      "kickoff": "2027-01-12T19:30:00Z",
+      "recorded_at": "2026-12-29T01:40:00.313308+00:00",
+      "home": "1. FSV Mainz 05",
+      "away": "TSG 1899 Hoffenheim",
+      "p_1x2": [
+        0.39099698,
+        0.21801585,
+        0.39098717
+      ],
+      "p_goals_over_2_5": 0.72983159,
+      "p_corners_over": 0.77665885,
+      "p_cards_over": 0.36745372,
+      "result": null
     }
   ]
 }
