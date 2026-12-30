@@ -9202,6 +9202,74 @@
       "p_corners_over": 0.77665885,
       "p_cards_over": 0.36745372,
       "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884674",
+      "kickoff": "2027-01-13T17:30:00Z",
+      "recorded_at": "2026-12-30T05:43:19.816592+00:00",
+      "home": "SV 07 Elversberg",
+      "away": "Eintracht Frankfurt",
+      "p_1x2": [
+        0.60610811,
+        0.17938073,
+        0.21451115
+      ],
+      "p_goals_over_2_5": 0.80442535,
+      "p_corners_over": 0.71255896,
+      "p_cards_over": 0.34228846,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884677",
+      "kickoff": "2027-01-13T19:30:00Z",
+      "recorded_at": "2026-12-30T05:43:19.816592+00:00",
+      "home": "1. FC Union Berlin",
+      "away": "SC Paderborn 07",
+      "p_1x2": [
+        0.31826327,
+        0.26112107,
+        0.42061566
+      ],
+      "p_goals_over_2_5": 0.51720036,
+      "p_corners_over": 0.47764923,
+      "p_cards_over": 0.33460458,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884682",
+      "kickoff": "2027-01-13T19:30:00Z",
+      "recorded_at": "2026-12-30T05:43:19.816592+00:00",
+      "home": "FC Bayern München",
+      "away": "Bayer 04 Leverkusen",
+      "p_1x2": [
+        0.75328204,
+        0.13782979,
+        0.10888817
+      ],
+      "p_goals_over_2_5": 0.79760137,
+      "p_corners_over": 0.78811388,
+      "p_cards_over": 0.20171246,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884680",
+      "kickoff": "2027-01-13T19:30:00Z",
+      "recorded_at": "2026-12-30T05:43:19.816592+00:00",
+      "home": "SC Freiburg",
+      "away": "Hamburger SV",
+      "p_1x2": [
+        0.7560203,
+        0.15771836,
+        0.08626135
+      ],
+      "p_goals_over_2_5": 0.62236427,
+      "p_corners_over": 0.51719946,
+      "p_cards_over": 0.36668258,
+      "result": null
     }
   ]
 }
