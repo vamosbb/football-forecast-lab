@@ -9333,6 +9333,23 @@
       "p_corners_over": 0.51719946,
       "p_cards_over": 0.36668258,
       "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884675",
+      "kickoff": "2027-01-14T19:30:00Z",
+      "recorded_at": "2026-12-31T05:45:58.463166+00:00",
+      "home": "FC Schalke 04",
+      "away": "SV Werder Bremen",
+      "p_1x2": [
+        0.37180474,
+        0.28390181,
+        0.34429345
+      ],
+      "p_goals_over_2_5": 0.43185397,
+      "p_corners_over": 0.48558971,
+      "p_cards_over": 0.26455035,
+      "result": null
     }
   ]
 }
