@@ -7717,7 +7717,16 @@
       "p_goals_over_2_5": 0.40349446,
       "p_corners_over": 0.60136423,
       "p_cards_over": 0.33628875,
-      "result": null
+      "result": {
+        "home_goals": 3,
+        "away_goals": 1,
+        "outcome": "1",
+        "logloss": 0.622327,
+        "brier": 0.33012,
+        "goals_over_2_5_brier": 0.355819,
+        "corners_brier": 0.15891,
+        "cards_brier": 0.11309
+      }
     },
     {
       "league": "it.1",
@@ -9434,6 +9443,431 @@
       "p_goals_over_2_5": 0.45802634,
       "p_corners_over": 0.47770192,
       "p_cards_over": 0.51408456,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878724",
+      "kickoff": "2027-01-16T12:30:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Coventry City FC",
+      "away": "Everton FC",
+      "p_1x2": [
+        0.34813826,
+        0.29074683,
+        0.36111492
+      ],
+      "p_goals_over_2_5": 0.53117572,
+      "p_corners_over": 0.58862059,
+      "p_cards_over": 0.27075102,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882727",
+      "kickoff": "2027-01-16T13:00:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Villarreal CF",
+      "away": "Deportivo Alavés",
+      "p_1x2": [
+        0.66325116,
+        0.18544189,
+        0.15130695
+      ],
+      "p_goals_over_2_5": 0.65120688,
+      "p_corners_over": 0.78169151,
+      "p_cards_over": 0.59339767,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401874846",
+      "kickoff": "2027-01-16T14:00:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Cagliari Calcio",
+      "away": "Como 1907",
+      "p_1x2": [
+        0.11469323,
+        0.22323771,
+        0.66206907
+      ],
+      "p_goals_over_2_5": 0.40103999,
+      "p_corners_over": 0.76377309,
+      "p_cards_over": 0.14492086,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884673",
+      "kickoff": "2027-01-16T14:30:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Borussia Dortmund",
+      "away": "SC Freiburg",
+      "p_1x2": [
+        0.56162527,
+        0.24260797,
+        0.19576676
+      ],
+      "p_goals_over_2_5": 0.49756109,
+      "p_corners_over": 0.53363246,
+      "p_cards_over": 0.31241739,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884668",
+      "kickoff": "2027-01-16T14:30:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Borussia Mönchengladbach",
+      "away": "1. FC Union Berlin",
+      "p_1x2": [
+        0.57573813,
+        0.22245738,
+        0.20180449
+      ],
+      "p_goals_over_2_5": 0.58902258,
+      "p_corners_over": 0.56492835,
+      "p_cards_over": 0.5736049,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884667",
+      "kickoff": "2027-01-16T14:30:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Hamburger SV",
+      "away": "FC Augsburg",
+      "p_1x2": [
+        0.31168057,
+        0.22837737,
+        0.45994206
+      ],
+      "p_goals_over_2_5": 0.66138657,
+      "p_corners_over": 0.59582718,
+      "p_cards_over": 0.3512675,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884665",
+      "kickoff": "2027-01-16T14:30:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "SC Paderborn 07",
+      "away": "1. FC Köln",
+      "p_1x2": [
+        0.43921895,
+        0.25318667,
+        0.30759438
+      ],
+      "p_goals_over_2_5": 0.54699986,
+      "p_corners_over": 0.73338907,
+      "p_cards_over": 0.26998442,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884671",
+      "kickoff": "2027-01-16T14:30:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "TSG 1899 Hoffenheim",
+      "away": "RB Leipzig",
+      "p_1x2": [
+        0.40564951,
+        0.20273179,
+        0.3916187
+      ],
+      "p_goals_over_2_5": 0.80288993,
+      "p_corners_over": 0.81914423,
+      "p_cards_over": 0.19311056,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879167",
+      "kickoff": "2027-01-16T15:00:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Chelsea FC",
+      "away": "Sunderland AFC",
+      "p_1x2": [
+        0.62848272,
+        0.2297609,
+        0.14175638
+      ],
+      "p_goals_over_2_5": 0.58521243,
+      "p_corners_over": 0.5678102,
+      "p_cards_over": 0.45983173,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878723",
+      "kickoff": "2027-01-16T15:00:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Hull City AFC",
+      "away": "Arsenal FC",
+      "p_1x2": [
+        0.16729781,
+        0.29009858,
+        0.54260361
+      ],
+      "p_goals_over_2_5": 0.41930921,
+      "p_corners_over": 0.65207361,
+      "p_cards_over": 0.51380429,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401879166",
+      "kickoff": "2027-01-16T15:00:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Liverpool FC",
+      "away": "Crystal Palace FC",
+      "p_1x2": [
+        0.75626031,
+        0.16071417,
+        0.08302552
+      ],
+      "p_goals_over_2_5": 0.7075538,
+      "p_corners_over": 0.64428019,
+      "p_cards_over": 0.48166121,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878722",
+      "kickoff": "2027-01-16T15:00:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Manchester City FC",
+      "away": "Nottingham Forest FC",
+      "p_1x2": [
+        0.70471342,
+        0.1998815,
+        0.09540508
+      ],
+      "p_goals_over_2_5": 0.58995699,
+      "p_corners_over": 0.6257744,
+      "p_cards_over": 0.31446006,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878721",
+      "kickoff": "2027-01-16T15:00:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Newcastle United FC",
+      "away": "Fulham FC",
+      "p_1x2": [
+        0.5701326,
+        0.26128828,
+        0.16857912
+      ],
+      "p_goals_over_2_5": 0.51662217,
+      "p_corners_over": 0.67290286,
+      "p_cards_over": 0.49813422,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882736",
+      "kickoff": "2027-01-16T15:15:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Club Atlético de Madrid",
+      "away": "Real Sociedad de Fútbol",
+      "p_1x2": [
+        0.78319823,
+        0.11785388,
+        0.09894789
+      ],
+      "p_goals_over_2_5": 0.85799297,
+      "p_corners_over": 0.67247726,
+      "p_cards_over": 0.45573052,
+      "result": null
+    },
+    {
+      "league": "fr.1",
+      "event_id": "401876358",
+      "kickoff": "2027-01-16T16:15:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Angers SCO",
+      "away": "Paris Saint-Germain FC",
+      "p_1x2": [
+        0.05073113,
+        0.11471626,
+        0.83455261
+      ],
+      "p_goals_over_2_5": 0.65705844,
+      "p_corners_over": 0.69130835,
+      "p_cards_over": 0.16151776,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401874796",
+      "kickoff": "2027-01-16T17:00:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "SS Lazio",
+      "away": "Bologna FC 1909",
+      "p_1x2": [
+        0.5599559,
+        0.22509108,
+        0.21495301
+      ],
+      "p_goals_over_2_5": 0.55231084,
+      "p_corners_over": 0.58863886,
+      "p_cards_over": 0.33740069,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882735",
+      "kickoff": "2027-01-16T17:30:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Real Betis Balompié",
+      "away": "RC Deportivo La Coruña",
+      "p_1x2": [
+        0.66453501,
+        0.18652371,
+        0.14894128
+      ],
+      "p_goals_over_2_5": 0.64078043,
+      "p_corners_over": 0.83328233,
+      "p_cards_over": 0.43302172,
+      "result": null
+    },
+    {
+      "league": "de.1",
+      "event_id": "401884669",
+      "kickoff": "2027-01-16T17:30:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Eintracht Frankfurt",
+      "away": "FC Bayern München",
+      "p_1x2": [
+        0.12480416,
+        0.15005219,
+        0.72514365
+      ],
+      "p_goals_over_2_5": 0.78011765,
+      "p_corners_over": 0.8506763,
+      "p_cards_over": 0.23874638,
+      "result": null
+    },
+    {
+      "league": "en.1",
+      "event_id": "401878725",
+      "kickoff": "2027-01-16T17:30:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Aston Villa FC",
+      "away": "Manchester United FC",
+      "p_1x2": [
+        0.61561455,
+        0.19951212,
+        0.18487333
+      ],
+      "p_goals_over_2_5": 0.76291203,
+      "p_corners_over": 0.68722356,
+      "p_cards_over": 0.51659542,
+      "result": null
+    },
+    {
+      "league": "fr.1",
+      "event_id": "401876357",
+      "kickoff": "2027-01-16T19:45:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "AJ Auxerre",
+      "away": "ES Troyes AC",
+      "p_1x2": [
+        0.44847901,
+        0.26809495,
+        0.28342605
+      ],
+      "p_goals_over_2_5": 0.44396861,
+      "p_corners_over": 0.66394536,
+      "p_cards_over": 0.36713241,
+      "result": null
+    },
+    {
+      "league": "fr.1",
+      "event_id": "401876353",
+      "kickoff": "2027-01-16T19:45:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "OGC Nice",
+      "away": "Le Havre AC",
+      "p_1x2": [
+        0.62696772,
+        0.2057815,
+        0.16725078
+      ],
+      "p_goals_over_2_5": 0.5771834,
+      "p_corners_over": 0.58893166,
+      "p_cards_over": 0.35736689,
+      "result": null
+    },
+    {
+      "league": "fr.1",
+      "event_id": "401876351",
+      "kickoff": "2027-01-16T19:45:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Stade Rennais FC 1901",
+      "away": "Racing Club de Lens",
+      "p_1x2": [
+        0.38860144,
+        0.19492957,
+        0.41646899
+      ],
+      "p_goals_over_2_5": 0.82250717,
+      "p_corners_over": 0.80736627,
+      "p_cards_over": 0.36790356,
+      "result": null
+    },
+    {
+      "league": "fr.1",
+      "event_id": "401876350",
+      "kickoff": "2027-01-16T19:45:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "RC Strasbourg Alsace",
+      "away": "Le Mans FC",
+      "p_1x2": [
+        0.59430176,
+        0.19938155,
+        0.20631669
+      ],
+      "p_goals_over_2_5": 0.67275869,
+      "p_corners_over": 0.2636848,
+      "p_cards_over": 0.43548612,
+      "result": null
+    },
+    {
+      "league": "it.1",
+      "event_id": "401875092",
+      "kickoff": "2027-01-16T19:45:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "SSC Napoli",
+      "away": "ACF Fiorentina",
+      "p_1x2": [
+        0.65390352,
+        0.19265874,
+        0.15343774
+      ],
+      "p_goals_over_2_5": 0.60036929,
+      "p_corners_over": 0.64720042,
+      "p_cards_over": 0.20401239,
+      "result": null
+    },
+    {
+      "league": "es.1",
+      "event_id": "401882730",
+      "kickoff": "2027-01-16T20:00:00Z",
+      "recorded_at": "2027-01-02T05:33:58.229504+00:00",
+      "home": "Málaga CF",
+      "away": "Real Madrid CF",
+      "p_1x2": [
+        0.02304925,
+        0.05683248,
+        0.92011828
+      ],
+      "p_goals_over_2_5": 0.83352882,
+      "p_corners_over": 0.75735835,
+      "p_cards_over": 0.44004039,
       "result": null
     }
   ]
